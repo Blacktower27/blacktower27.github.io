@@ -6,8 +6,8 @@ description: "Publications by Jingxi Lu in robotics, safe learning, vision-langu
 
 <div class="page-shell">
   <header class="page-hero">
-    <p class="eyebrow">Publications</p>
-    <h1>Research across robotics, learning, and systems.</h1>
+    <p class="eyebrow">Paper shelf</p>
+    <h1>Publications</h1>
     <p>
       Publications and preprints in safe robot autonomy, bipedal navigation,
       efficient multimodal inference, and learning-assisted optimization.

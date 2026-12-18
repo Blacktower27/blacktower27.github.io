@@ -6,8 +6,8 @@ description: "Research by Jingxi Lu in safe reinforcement learning, fault-tolera
 
 <div class="page-shell">
   <header class="page-hero">
-    <p class="eyebrow">Research</p>
-    <h1>Learning systems grounded in dynamics and safety.</h1>
+    <p class="eyebrow">Lab notebook</p>
+    <h1>Research</h1>
     <p>
       I study how robots can continue to move and act safely when actuators,
       terrain, and observations depart from nominal conditions. My work spans
