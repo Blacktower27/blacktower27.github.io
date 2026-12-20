@@ -28,13 +28,13 @@ redirect_from:
       <h2 id="robot-desk-title">Desk buddy</h2>
       <span aria-hidden="true">★</span>
     </header>
-    <div class="robot-desk__scene">
-      <div class="mouse-stage" aria-hidden="true">
-        <span class="mouse-stage__star">✦</span>
-        <img class="desk-mouse" src="/assets/images/openmoji-mouse.svg" width="190" height="190" alt="">
-        <span class="mouse-stage__treat">♥</span>
-        <span class="mouse-stage__sleep">z z z</span>
-      </div>
+    <div class="mouse-stage" data-mouse-stage>
+      <button class="desk-mouse" type="button" data-desk-mouse aria-label="Pet the rat" disabled>
+        <span class="desk-mouse__facing">
+          <img src="/assets/images/openmoji-mouse.svg?v=2" width="112" height="112" alt="">
+        </span>
+        <span class="desk-mouse__sleep" aria-hidden="true">Z z z</span>
+      </button>
     </div>
     <p class="robot-desk__status" data-robot-status role="status">Waiting for a crumb of cheese.</p>
     <div class="robot-desk__tools" data-robot-tools hidden>
@@ -42,9 +42,9 @@ redirect_from:
       <button type="button" data-robot-nap aria-pressed="false">Nap mode</button>
     </div>
     <p class="robot-desk__credit">
-      Mouse by <a href="https://openmoji.org/">OpenMoji</a> ·
+      Adapted from <a href="https://openmoji.org/">OpenMoji</a> ·
       <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
     </p>
   </section>
 </div>
-<script src="/assets/js/home-robot.js?v=2" defer></script>
+<script src="/assets/js/home-robot.js?v=4" defer></script>
