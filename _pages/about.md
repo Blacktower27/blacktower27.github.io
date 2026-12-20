@@ -19,7 +19,10 @@ redirect_from:
     <nav class="postcard__links" aria-label="Quick links">
       <a href="/publications/">Papers <span aria-hidden="true">↗</span></a>
       <a href="/cv/">CV <span aria-hidden="true">↗</span></a>
-      <a href="mailto:jlu49@ncsu.edu">Say hi <span aria-hidden="true">↗</span></a>
+      <details class="postcard__contact">
+        <summary>Say hi <span aria-hidden="true">✉</span></summary>
+        <a href="mailto:jlu49@ncsu.edu">jlu49@ncsu.edu</a>
+      </details>
     </nav>
   </section>
 

@@ -814,7 +814,8 @@ a {
   gap: 0.65rem;
 }
 
-.postcard__links a,
+.postcard__links > a,
+.postcard__contact summary,
 .robot-desk__tools button {
   display: inline-flex;
   min-height: 44px;
@@ -829,6 +830,33 @@ a {
   text-decoration: none;
 
   &:hover { background: #e8efdb; }
+}
+
+.postcard__links { align-items: flex-start; }
+
+.postcard__contact {
+  position: relative;
+
+  summary {
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+  }
+
+  a {
+    position: absolute;
+    z-index: 1;
+    inset-inline-end: 0;
+    top: calc(100% + 0.35rem);
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #576c5a;
+    border-radius: 0.65rem;
+    background: #fffdf8;
+    color: #2c352c;
+    white-space: nowrap;
+    user-select: text;
+  }
 }
 
 .robot-desk {
